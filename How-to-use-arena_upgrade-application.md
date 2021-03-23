@@ -2,9 +2,9 @@ arena_upgrade application is a Windows/Mac utility which allows applying support
 
 **Download**
 * Download the arena_upgrade executable for the Operating System where Arena is running and save it to a folder
-  * [Windows 64bit](https://we.tl/t-VmvUfSvy59) (md5sum: 7cb9d0f8056154cfcdd033cfcaec7d87)
-  * [Windows 32bit](https://we.tl/t-uEbXF1tjID) (md5sum: 7b3278b2f89eae4ef53805ba6c6ec072)
-  * [macOS](https://we.tl/t-rdW30UTKEd) (md5sum: e4483613c0409ea2ccbb9c1fc76cd4fd) - you may have to grant execute permission to the command by "chmod +x arena_upgrade_osx" in Terminal
+  * [Windows 64bit](https://we.tl/t-aqdRWSHwZ3) (version: 1.1 - md5sum: 3f9db5bf858f087f4a667356a948b722)
+  * [Windows 32bit](https://we.tl/t-nYkACppgjv) (version: 1.1 - md5sum: 2fc3fabf1eff8647bce0cf8d11bb4644)
+  * [macOS](https://we.tl/t-xh41TCfOnb) (version: 1.1 - md5sum: ff81375011cd82d591198f8a52ae1874) - you may have to grant execute permission to the command by "chmod +x arena_upgrade_osx" in Terminal (without "" quotes!)
 * Make sure Arena is running and accessible via http://localhost:8080 (test it in a web browser)
 
 **Usage**
